@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body class="bg-purple-300 flex justify-center items-center min-h-screen h-25">
+    <div class="max-w-xl mx-auto bg-rose-950 p-6 rounded-lg text-white">
+        <h1 class="text-4xl font-normal text-center mb-4">Events List in Almaty  city</h1>
+        <div class="mb-6">
+            <h2 class="text-lg font-bold mb-2">Enter Event's Details</h2>
+            <input id="eventName" type="text" placeholder="Event's Theme" class="w-full p-3 border rounded mb-2">
+            <input id="eventLocation" type="text" placeholder="Event's Location" class="w-full p-3 border rounded mb-2">
+            <input id="eventImage" type="text" placeholder="Event's Photo URL" class="w-full p-3 border rounded mb-2">
+            <input id="eventDescription" type="text" placeholder="Event's Description" class="w-full p-3 border rounded mb-2">
+            <button onclick="addEvent()" class="bg-neutral-700 text-white items-center px-3 py-2 rounded font-bold">Add to List</button>
+        </div>
+    </div>
+    <div id="eventList" class="grid grid-col-4 gap-5 mt-6 max-w-6xl mx-auto"></div>
+    <script src="script.js"></script>
+</body>
+</html>
